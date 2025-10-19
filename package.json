@@ -1,0 +1,18 @@
+{
+  "name": "lesson4",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "index": "node --watch index"
+  },
+  "keywords": [],
+  "author": "ahuvi",
+  "license": "ISC",
+  "dependencies": {
+    "package": "^1.0.1",
+    "pad-left": "^2.1.0"
+  },
+  "description": ""
+}
