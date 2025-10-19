@@ -1,5 +1,5 @@
 //5.1
-import colors from "colors";
+import colors, { green } from "colors";
 import fs from "fs";
 //1
 //2 אופציות
@@ -31,3 +31,9 @@ lines.forEach((line, index) => {
     // טיפול בשגיאות אם הקובץ לא נמצא או אין הרשאות
     console.error("אירעה שגיאה סינכרונית:", err);
 }
+
+
+//5.5
+colors.setTheme({
+   theme:green.underline
+})
