@@ -1,5 +1,5 @@
 
-import { appendFileSync } from 'fs';
+import  fs from 'fs';
 // for (let i = 1; i <= 15; i++) {
 //     const spaces = ' '.repeat(i - 1); // i-1 רווחים
 //     console.log(spaces + "HELLO");
@@ -16,7 +16,7 @@ for (let i = 1; i <= 15; i++) {
     if (err) {
       console.error('Error writing file:', err);
     } else {
-      console.log('padLeft.txt נוצר בהצלחה בתיקיית הפרויקט!');
+      console.log('padLeft.txt נוצר בהצלחה!');
     }
   });
 
