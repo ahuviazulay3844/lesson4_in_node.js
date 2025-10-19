@@ -5,12 +5,14 @@
   "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "index": "node --watch index"
+    "index": "node --watch index",
+    "index2": "node --watch index2"
   },
   "keywords": [],
   "author": "ahuvi",
   "license": "ISC",
   "dependencies": {
+    "colors": "^1.4.0",
     "package": "^1.0.1",
     "pad-left": "^2.1.0",
     "text-is-upper-case": "^1.2.9"

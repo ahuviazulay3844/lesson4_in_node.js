@@ -2,6 +2,7 @@
 import  fs from 'fs';
 import padLeft from "pad-left";
 import { isUpperCase } from "text-is-upper-case";
+import colors from "colors";
 //1
 let word="";
 for (let i = 1; i <= 15; i++) {
@@ -28,4 +29,4 @@ for (let i = 1; i <= 15; i++) {
 console.log(isUpperCase("HELLO WORLD")); // true
 console.log(isUpperCase("HELLO WORLD1")); // true
 console.log(isUpperCase("HELLO WORlD1")); // false
-//5
+
