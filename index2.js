@@ -3,6 +3,7 @@ import colors from "colors";
 import fs from "fs";
 //1
 //2 אופציות
+//5.5
 colors.setTheme({
     theme:["green","underline"]
  });
@@ -37,4 +38,4 @@ lines.forEach((line, index) => {
 }
 
 
-//5.5
+
