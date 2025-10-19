@@ -7,6 +7,10 @@ let word="";
 for (let i = 1; i <= 15; i++) {
     word+=padLeft("hello world", "hello world".length + i -1, ' ');
     console.log(padLeft("hello world", "hello world".length + i -1, ' '));
+    if (i % 2 !== 0) 
+        {
+            console.log(`איטרציה ${i} (אי-זוגי): תוצאת בדיקת אותיות גדולות: ${isUpperCase(word)}`);
+        }
 }
 //2
   // יוצרים או מעדכנים קובץ padLeft.txt עם תוכן הפונקציה
@@ -24,3 +28,4 @@ for (let i = 1; i <= 15; i++) {
 console.log(isUpperCase("HELLO WORLD")); // true
 console.log(isUpperCase("HELLO WORLD1")); // true
 console.log(isUpperCase("HELLO WORlD1")); // false
+//5
