@@ -1,9 +1,13 @@
 //5.1
-import colors, { green } from "colors";
+import colors from "colors";
 import fs from "fs";
 //1
 //2 אופציות
-console.log("my name is:".blue);
+colors.setTheme({
+    theme:["green","underline"]
+ });
+ 
+console.log("my name is:".theme);
 console.log("ahuvi azulay"['rainbow']);
 console.log('i like cake and pies'.underline.red) 
 
@@ -34,6 +38,3 @@ lines.forEach((line, index) => {
 
 
 //5.5
-colors.setTheme({
-   theme:green.underline
-})
