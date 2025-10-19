@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "index": "node --watch index",
-    "index2": "node --watch index2"
+    "index": "node --watch index.js",
+    "index2": "node --watch index2.js"
   },
   "keywords": [],
   "author": "ahuvi",
