@@ -11,4 +11,12 @@ for (let i = 1; i <= 15; i++) {
     console.log(padLeft("hello world", "hello world".length + i -1, ' '));
 }
 
+  // יוצרים או מעדכנים קובץ padLeft.txt עם תוכן הפונקציה
+  fs.writeFile('padLeft.txt', word, (err) => {
+    if (err) {
+      console.error('Error writing file:', err);
+    } else {
+      console.log('padLeft.txt נוצר בהצלחה בתיקיית הפרויקט!');
+    }
+  });
 
