@@ -1,16 +1,14 @@
 
 import  fs from 'fs';
-// for (let i = 1; i <= 15; i++) {
-//     const spaces = ' '.repeat(i - 1); // i-1 רווחים
-//     console.log(spaces + "HELLO");
-//   }
 import padLeft from "pad-left";
+import { isUpperCase } from "text-is-upper-case";
+//1
 let word="";
 for (let i = 1; i <= 15; i++) {
     word+=padLeft("hello world", "hello world".length + i -1, ' ');
     console.log(padLeft("hello world", "hello world".length + i -1, ' '));
 }
-
+//2
   // יוצרים או מעדכנים קובץ padLeft.txt עם תוכן הפונקציה
   fs.writeFile('padLeft.txt', word, (err) => {
     if (err) {
@@ -19,4 +17,10 @@ for (let i = 1; i <= 15; i++) {
       console.log('padLeft.txt נוצר בהצלחה!');
     }
   });
-
+  //3
+ //הוא הוצא משימוש יש דברים כמו REAPEAT שהם יותר יעילים ולא צריך להוריד חבילות בשבילם
+//4
+//מחזיר TRUE אם כל המחרוזת שיש בה אותיות  האם הם גדולות בלבד ו FALSE  אחרת.
+console.log(isUpperCase("HELLO WORLD")); // true
+console.log(isUpperCase("HELLO WORLD1")); // true
+console.log(isUpperCase("HELLO WORlD1")); // false
